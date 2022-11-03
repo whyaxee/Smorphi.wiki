@@ -9,3 +9,4 @@
 
 ### Product Information
 - [Datasheet](https://github.com/whyaxee/Smorphi/wiki/Smorphi-Datasheet)
+- Assembly Manual
