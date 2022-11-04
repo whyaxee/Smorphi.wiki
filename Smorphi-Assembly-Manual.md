@@ -4,4 +4,4 @@ Click here to download 2 unit Smorphi's assembly guide
 
 Click here to download 4 unit Smorphi's assembly guide
 
-[Link]()
+[Link](https://github.com/whyaxee/Smorphi/blob/main/2022_10_19_Assembly_manual_smorphi_4units.pdf)
