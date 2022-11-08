@@ -5,4 +5,4 @@ Thank you all for visiting the Smorphi Wiki. This page aims to be a one stop pag
 Want to know more about the specifications of the robot? The [datasheet](https://github.com/whyaxee/Smorphi/wiki/Smorphi-Datasheet) provides information on the masterboard and slaveboard used in the robot.
 
 # Frequently Asked Questions
-Any questions regarding the Smorphi? You can find frequently asked questions [here]()
+Any questions regarding the Smorphi? You can find frequently asked questions [here](https://github.com/whyaxee/Smorphi/wiki/Frequently-Asked-Questions)
